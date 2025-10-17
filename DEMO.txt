@@ -1,0 +1,3 @@
+change directory to the path of the folder.
+cd ____copy path___ of folder in command prompt.
+go to GitHub and create new respository.
